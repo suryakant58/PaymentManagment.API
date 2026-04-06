@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../PaymentManagment.Application/PaymentManagment.Application.csproj" />
+  <Project Path="../PaymentManagment.Domain/PaymentManagment.Domain.csproj" />
+  <Project Path="../PaymentManagment.Infrastucture/PaymentManagment.Infrastucture.csproj" />
+  <Project Path="../PaymentManagment.UnitTests/PaymentManagment.UnitTests.csproj" />
+  <Project Path="PaymentManagment.API.csproj" />
+</Solution>
